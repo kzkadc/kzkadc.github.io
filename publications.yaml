@@ -220,7 +220,7 @@
         - *yamaguchi_jp
         - *kumagai_jp
         - *hamagami_jp
-      title:
+      title: Test-time State-augmented Adaptive Forecasting for Time Series Foundation Models
       published_in: 第29回情報論的学習理論ワークショップ (IBIS2026), 1-151, 2025年10月27日.
       links:
         - Poster: /assets/publications/IBIS2026_poster.pdf
