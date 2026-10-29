@@ -216,6 +216,19 @@
   papers:
     - authors:
         - *adachi_jp
+        - 金井 関利
+        - *yamaguchi_jp
+        - *kumagai_jp
+        - *hamagami_jp
+      title:
+      published_in: 第29回情報論的学習理論ワークショップ (IBIS2026), 1-151, 2025年10月27日.
+      links:
+        - Poster: /assets/publications/IBIS2026_poster.pdf
+      abstract: >-
+        ゼロショットで時系列予測が可能な時系列基盤モデルは、現状多くがTransformerをベースとしているため、入力窓長に対して計算量が大きく増加する。一方で、入力窓長を短くすると計算量は小さくなるが、入力窓より過去の情報を参照できないため予測精度が低下する。本研究では状態を持つ軽量なモジュールを導入し、短い入力窓でも入力窓を超えた時間依存性を捉えることで予測精度を維持する手法を提案する。
+
+    - authors:
+        - *adachi_jp
         - *yamaguchi_jp
         - *hamagami_jp
       title: Vision-language基盤モデルの画像破損に対するテスト時適応
