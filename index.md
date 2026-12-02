@@ -12,7 +12,7 @@ Research Scientist at Computer and Data Science Laboratories, NTT / Ph.D. studen
 
 ### Reviewer
 
-- AAAI 2026
+- AAAI 2026, 2027
 - NLDL 2026
 - ICML 2025, 2026
   - Gold reviewer: 2026
